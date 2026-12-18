@@ -1,19 +1,32 @@
-# Hi, I’m Dennis
+# Dennis Koech
 
-I’m a self-taught web developer working with JavaScript. I’m interested in how interfaces help people make decisions when the data is incomplete.
+**Web developer** · Tampere, Finland · [LinkedIn](https://www.linkedin.com/in/koechdennis/)
+
+I work with JavaScript, React, Next.js and Node.js. My current focus is frontend development and automated testing.
+
+At Ilves, I worked with staff on a calendar that could split a single booking into several available time slots. I imported bookings through a REST API and built the feature with Laravel and FullCalendar.
+
+In Nairobi, I ran usability tests for a mobile app at Netwookie and trained clients to use Odoo at WAN Technologies.
 
 ## [Roomcheck](https://github.com/denyskoech/roomcheck)
 
-Four people need a room for half an hour. Harbor is empty, but its next booking starts in exactly 30 minutes. Can the team use it? What changes if the sensor goes offline?
+[**Open the floor plan**](https://denyskoech.github.io/roomcheck/) · [Room selection rules](https://github.com/denyskoech/roomcheck/blob/main/docs/rules.js) · [Automated tests](https://github.com/denyskoech/roomcheck/blob/main/test/rooms.test.js)
 
-[**Try the floor plan**](https://denyskoech.github.io/roomcheck/) · [Simulate a sensor outage](https://denyskoech.github.io/roomcheck/?outage=1) · [Read the selection rules](https://github.com/denyskoech/roomcheck/blob/main/docs/rules.js) · [See the tests](https://github.com/denyskoech/roomcheck/blob/main/test/rooms.test.js)
+Four people need a room at 10:00. Harbor is free until 10:30, so half an hour fits exactly. [Ask for 45 minutes](https://denyskoech.github.io/roomcheck/?minutes=45) and Roomcheck suggests Cloud instead.
 
-The demo uses JavaScript, an SVG floor plan and fictional office data. Open **How it works** to run the room checks in your browser.
+[Switch off Harbor’s sensor](https://denyskoech.github.io/roomcheck/?outage=1) and the floor plan marks the room as **unknown**, even though the last reading said it was empty.
 
-## More projects and practice
+The demo uses fictional office data. The tests cover 384 combinations of meeting requirements and sensor status.
 
-| Example | What to look for |
-| --- | --- |
-| [Personal blog](https://github.com/denyskoech/personal-blog/blob/main/next-app/src/app/blog/page.js) | A Next.js learning project. Follow an article search from the URL to SQLite and back to the results. |
-| [Keyboard drum kit](https://github.com/denyskoech/30-Day-JS/blob/master/Drumkit%2001/script.js) | A course exercise in keyboard events, audio playback and CSS transitions. |
-| [Bankist account summary](https://github.com/denyskoech/My-code/blob/master/Arrays-Bankist/script.js) | A course exercise using array methods to calculate balances and show the result on a page. |
+## More code
+
+[Article search in Next.js](https://github.com/denyskoech/personal-blog/blob/main/next-app/src/app/blog/page.js) · Follow a search term from the URL to a SQLite query and back to the results page.
+
+<details>
+<summary>JavaScript course exercises</summary>
+
+[Keyboard drum kit](https://github.com/denyskoech/30-Day-JS/blob/master/Drumkit%2001/script.js) · Keyboard events, audio playback and CSS transitions
+
+[Bankist account summary](https://github.com/denyskoech/My-code/blob/master/Arrays-Bankist/script.js) · Calculating account balances with array methods
+
+</details>
